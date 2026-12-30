@@ -153,7 +153,7 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
-                        </div><a href="https://github.com/bhanutejaswi520/BHANU.portfolio." target="_blank" rel="noopener">View portfolio repository ↗</a>
+                        </div><a href="https://github.com/BhanuTejaswi10/bhanu-profile.git" target="_blank" rel="noopener">View portfolio repository ↗</a>
                     </div>
                 </article>
                 <article class="glass project">
@@ -165,7 +165,7 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
                         <div class="chips">
                             <span>Python</span>
                             <span>Data</span>
-                        </div><a href="https://github.com/bhanutejaswi520" target="_blank" rel="noopener">GitHub profile ↗</a>
+                        </div><a href="https://github.com/BhanuTejaswi10" target="_blank" rel="noopener">GitHub profile ↗</a>
                     </div>
                 </article>
                 <article class="glass project">
@@ -178,7 +178,7 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
                             <span>Python</span>
                             <span>HTML / CSS</span>
                             <span>JavaScript</span>
-                        </div><a href="https://github.com/bhanutejaswi520" target="_blank" rel="noopener">GitHub profile ↗</a></div>
+                        </div><a href="https://github.com/BhanuTejaswi10" target="_blank" rel="noopener">GitHub profile ↗</a></div>
                     </article>
                 </div>
             </div>
@@ -201,7 +201,7 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
             <article class="glass edu">
                 <span class="edu-icon">📚</span>
                 <div>
-                    <span class="badge">Intermediate / Class 12</span>
+                    <span class="badge">Intermediate </span>
                     <h3>RamaBanam Junior College</h3>
                     <p>Academic years: 2022–2024</p>
                 </div>
@@ -209,7 +209,7 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
             <article class="glass edu">
                 <span class="edu-icon">🏫</span>
                 <div>
-                    <span class="badge">Class 10 / SSC</span>
+                    <span class="badge">SSC</span>
                     <h3>Bhashyam High School</h3>
                     <p>Board: SSC · Completed: 2022</p>
                 </div>
@@ -228,25 +228,12 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
                 <div class="glass card contact-info">
                     <h3>Find me online</h3>
                     <p>Interested in learning opportunities, collaboration and technology conversations.</p>
-                    <div>✉ <a href="mailto:bhanutejaswi@gmail.com">YOUR_EMAIL@example.com</a>
+                    <div>✉ <a href="mailto:bhanutejaswi1007@gmail.com">bhanutejaswi1007@gmail.com</a>
                     </div>
-                    <div>⌘ <a href="https://github.com/bhanutejaswi520" target="_blank" rel="noopener">github.com/bhanutejaswi520</a>
-                    </div><div>↗ <a href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">LinkedIn / YOUR_PROFILE</a>
+                    <div>⌘ <a href="https://github.com/BhanuTejaswi10" target="_blank" rel="noopener">github.com/BhanuTejaswi10</a>
+                    </div><div>↗ <a href="https://www.linkedin.com/in/bhanu-tejaswi-133bb039b" target="_blank" rel="noopener">LinkedIn / bhanu-tejaswi-133bb039b</a>
                     </div>
-                    <p class="hint">Replace email and LinkedIn placeholders before publishing.</p>
-                    </div>
-                    <form class="glass card" id="contactForm">
-                        <label>Your name<input name="name" maxlength="100" required placeholder="Your name">
-                        </label>
-                        <label>Email address<input name="email" type="email" maxlength="200" required placeholder="you@example.com">
-                        </label>
-                        <label>Message<textarea name="message" maxlength="3000" required placeholder="Your message...">
-                        </textarea>
-                        </label>
-                        <button class="btn primary" type="submit">Compose Message ↗</button>
-                        <p class="hint" id="status" aria-live="polite">Opens an email application once the recipient email is configured.</p>
-                        </form>
-                        </div>
+                     </div>
                         </div>
                         </section>
                         </main>
@@ -261,8 +248,8 @@ gap:22px;color:#c4c9de;font-size:.88rem}.links a:hover,.contact a:hover{color:wh
 const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');
 menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕ Close':'☰ Menu'});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',
 ()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰ Menu'}));document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const email='bhanutejaswi520@gmail.com';if(email.startsWith('YOUR_')){document.getElementById('status')
-.textContent='Replace bhanutejaswi520@gmail.com in the HTML first.';return;}const d=new FormData(e.currentTarget);location.href='mailto:'+email+'?subject='+encodeURIComponent
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const email='bhanutejaswi1007@gmail.com';if(email.startsWith('YOUR_')){document.getElementById('status')
+.textContent='Replace bhanutejaswi1007@gmail.com in the HTML first.';return;}const d=new FormData(e.currentTarget);location.href='mailto:'+email+'?subject='+encodeURIComponent
 ('Portfolio enquiry from '+d.get('name'))+'&body='+encodeURIComponent('From: '+d.get('name')+'Email: '+d.get('email')+''+d.get('message'))});
 </script>
 </body>
